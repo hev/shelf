@@ -120,8 +120,8 @@ metadata.
 - `README.md:82` ("One **Turbopuffer** namespace") and `:192` (env comment) → hev
   search backing; the §Namespace-shape and §Architecture prose otherwise stand
   (routing story is unchanged).
-- `CLAUDE.md:99,118` and `AGENTS.md:47` — update "The gateway" / Run sections: hev
-  search behind Layer, `keys` auth, new secret reference.
+- Check the [run instructions](README.md#run-it) for scoped Layer inbound
+  authentication and keep secrets out of the repository.
 - `docs/fused-leg-attribution.md:86` ("Turbopuffer native fusion") is a historical
   finding — add a one-line note that the backend is now hev search; don't rewrite
   history.
@@ -173,7 +173,7 @@ Phase 0 → (1, 2, 3, 4 in parallel) → 5. File the Phase 5 provisioning reques
 Turbopuffer references to scrub (outside `firn_demo/`):
 `.env.example`, `.dev.vars.example`, `shelf_common/config.py`,
 `shelf_common/gateway.py`, `deploy/vectorstore.yaml`, `deploy/index.yaml`,
-`README.md`, `CLAUDE.md`, `AGENTS.md`, `docs/fused-leg-attribution.md`.
+`README.md`, `docs/fused-leg-attribution.md`.
 
 `firn`/`firnflow` references (all inside `firn_demo/`, deleted in Phase 3 except
 the salvaged engine YAML): the whole `firn_demo/` tree.
