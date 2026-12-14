@@ -185,6 +185,19 @@ authoritative in the gateway docs — see
 [Index CRD](https://hevlayer.com/docs/kubernetes/index-crd) in the
 [layer](https://github.com/hev/layer) repo.
 
+## Checking backend parity
+
+Compare the [FastAPI routes](search/app.py) and [Worker](src/worker.js) against
+Layer's query documentation and OpenAPI schema. Check the routing and hybrid
+echoes from `/api/search` and the corpus histogram from `/api/facets`.
+Keep the indexer's `embed_passages` paired with `embed_query` locally and
+the Worker query prefix in production. Applying the query instruction to
+passages changes semantic retrieval.
+
+Fetch the pinned dataset at runtime and keep it out of Git. Use a Layer inbound
+key scoped to `shelf-books` on the server. Report routing defects and
+operational interventions as Layer issues and propose capability gaps as RFCs.
+
 ## Run it
 
 ```bash
